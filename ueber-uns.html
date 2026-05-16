@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Über uns – Ristorante Mediterraneo Bayreuth</title>
+  <meta name="description" content="Lernen Sie Bettina und Vincenzo Iacono Manno kennen – die Familie hinter dem Ristorante Mediterraneo in Bayreuth. Authentische Küche, familiäres Ambiente, herzliche Gastfreundschaft.">
+  <meta name="keywords" content="Ristorante Mediterraneo Bayreuth, Vincenzo Iacono Manno, Bettina Iacono Manno, Italienisches Restaurant Bayreuth Familie">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .team-card {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 4rem;
+      align-items: center;
+      padding: 4rem 0;
+      border-bottom: 1px solid rgba(0,0,0,.06);
+    }
+    .team-card:last-child { border-bottom: none; }
+    .team-card.reverse { direction: rtl; }
+    .team-card.reverse > * { direction: ltr; }
+    .team-card__img {
+      width: 100%;
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+    }
+    .team-card__name {
+      font-family: var(--font-head);
+      font-size: 2rem;
+      margin-bottom: .4rem;
+    }
+    .team-card__role {
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--color-gold);
+      margin-bottom: 1.5rem;
+    }
+    .team-card__text { color: var(--color-text-muted); }
+    .festspiel-banner {
+      background: var(--color-olive);
+      color: var(--color-white);
+      padding: 3rem 0;
+      text-align: center;
+    }
+    .festspiel-banner h3 { color: var(--color-white); margin-bottom: .8rem; }
+    .festspiel-banner p  { color: rgba(255,255,255,.85); max-width: 600px; margin: 0 auto; }
+    @media (max-width: 768px) {
+      .team-card { grid-template-columns: 1fr; }
+      .team-card.reverse { direction: ltr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ══ -->
+  <nav class="nav" role="navigation" aria-label="Hauptnavigation">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo">
+          Ristorante Mediterraneo
+          <span>Cucina Italiana · Bayreuth</span>
+        </a>
+        <ul class="nav__links" role="list">
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="speisekarte.html">Speisekarte</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html" class="btn btn--primary">Reservieren</a></li>
+        </ul>
+        <button class="nav__burger" aria-label="Menü öffnen">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav__mobile">
+      <a href="index.html">Startseite</a>
+      <a href="speisekarte.html">Speisekarte</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="kontakt.html">Reservierung & Kontakt</a>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <div class="about-hero">
+    <div class="container">
+      <p class="section-label" style="display:inline-block; margin-bottom: .8rem;">La nostra storia</p>
+      <h1>Über uns</h1>
+      <p>Familie, Leidenschaft und die Liebe zur italienischen Küche – das ist das Herz des Ristorante Mediterraneo.</p>
+    </div>
+  </div>
+
+  <!-- ══ GESCHICHTE ══ -->
+  <section class="section" aria-labelledby="story-heading">
+    <div class="container">
+      <div class="about-story__grid fade-in">
+        <img
+          class="about-story__img"
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80&auto=format&fit=crop"
+          alt="Gemütliches Restaurant-Ambiente mit warmem Licht, gedeckten Tischen und mediteraner Einrichtung"
+          loading="lazy"
+          width="900" height="1125">
+        <div class="about-story__text">
+          <p class="section-label">Unsere Geschichte</p>
+          <h2 id="story-heading">Eine Küche, die von Herzen kommt</h2>
+          <p>
+            Was als Traum begann, ist heute ein fester Bestandteil des Bayreuther Gastrolebens:
+            das Ristorante Mediterraneo in der Bahnhofstraße 13. Vincenzo Iacono Manno brachte
+            aus seiner süditalienischen Heimat nicht nur Rezepte mit – sondern die Philosophie,
+            dass gutes Essen Seele und Gesellschaft braucht.
+          </p>
+          <p>
+            Gemeinsam mit seiner Frau Bettina hat er in Bayreuth ein Zuhause gefunden,
+            das er mit jedem Teller, der die Küche verlässt, ein Stück weit nach Italien
+            verwandelt. Die Speisekarte erzählt von seiner Kindheit, von sonntäglichen
+            Familienessen und von dem Duft, der früher durch das Haus seiner Nonna zog.
+          </p>
+          <p>
+            Bettina bringt das Bayreuth-Herz ins Haus: Sie ist die Seele des Service,
+            kennt ihre Stammgäste beim Namen und sorgt dafür, dass sich jeder Besucher
+            vom ersten Moment an willkommen fühlt. Bei ihr landen Feiertagsreservierungen,
+            besondere Wünsche und die gelegentliche Überraschung für Geburtstagsgäste.
+          </p>
+          <p>
+            Zusammen haben sie ein Restaurant geschaffen, das keine Kompromisse macht:
+            keine Tiefkühlkost, keine abgekürzten Wege, kein touristisches Einheitsbrei.
+            Nur echte Zutaten, überlieferte Methoden und der aufrichtige Wunsch,
+            dass Sie satt, glücklich und mit einem Lächeln nach Hause gehen.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ZITAT ══ -->
+  <div class="quote-section">
+    <div class="container">
+      <p class="blockquote fade-in">La dolce vita nel cuore di Bayreuth</p>
+      <p class="blockquote-attr fade-in">Das süße Leben mitten im Herzen Bayreuths — das Motto von Bettina &amp; Vincenzo Iacono Manno</p>
+    </div>
+  </div>
+
+  <!-- ══ TEAM ══ -->
+  <section class="section" aria-labelledby="team-heading">
+    <div class="container">
+      <div class="text-center fade-in" style="margin-bottom: 1rem;">
+        <p class="section-label">Die Menschen dahinter</p>
+        <h2 id="team-heading">Bettina &amp; Vincenzo</h2>
+      </div>
+
+      <div class="team-card fade-in">
+        <img
+          class="team-card__img"
+          src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=700&q=80&auto=format&fit=crop"
+          alt="Koch bei der Arbeit in einer professionellen Küche – frische Pasta wird zubereitet"
+          loading="lazy"
+          width="700" height="875">
+        <div>
+          <p class="team-card__role">Küchenchef & Mitgründer</p>
+          <h3 class="team-card__name">Vincenzo Iacono Manno</h3>
+          <p class="team-card__text">
+            Vincenzo wuchs in einer kleinen Stadt in Kalabrien auf, wo Essen kein Alltag war,
+            sondern ein Ritual. Jeden Sonntag kochte die Familie stundenlang – Ragù, der den
+            ganzen Morgen auf dem Herd stand, selbst gemachte Pasta, eingelegte Auberginen
+            aus dem eigenen Garten.
+          </p>
+          <p class="team-card__text">
+            Als er nach Bayreuth kam, fand er eine Stadt, die offen war für echte Geschmäcker.
+            Er brachte seine Rezepte mit, verfeinerte sie über die Jahre und entwickelte
+            eine Handschrift, die man nach dem ersten Bissen erkennt: herzlich, ehrlich, unverwechselbar.
+          </p>
+          <p class="team-card__text">
+            Für Vincenzo ist Kochen keine Technik – es ist eine Sprache. Und er spricht sie täglich.
+          </p>
+        </div>
+      </div>
+
+      <div class="team-card reverse fade-in">
+        <img
+          class="team-card__img"
+          src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?w=700&q=80&auto=format&fit=crop"
+          alt="Elegantes Restaurantinterieur mit warmem Licht, weißen Tischtüchern und Weinflaschen im Regal"
+          loading="lazy"
+          width="700" height="875">
+        <div>
+          <p class="team-card__role">Gastgeberin & Mitgründerin</p>
+          <h3 class="team-card__name">Bettina Iacono Manno</h3>
+          <p class="team-card__text">
+            Bettina ist das Gesicht des Ristorante Mediterraneo, das man als erstes sieht
+            und als letztes vergisst. Sie begrüßt Stammgäste wie alte Freunde, führt Neugäste
+            behutsam durch die Karte und hat ein Gespür dafür, was an jedem Abend gebraucht wird –
+            ob Ruhe, Geselligkeit oder das besondere Extra für einen Geburtstag.
+          </p>
+          <p class="team-card__text">
+            Als gebürtige Bayreutherin kennt sie ihre Stadt und ihre Menschen. Sie hat das
+            Ristorante Mediterraneo von Anfang an mitgeprägt und dafür gesorgt, dass es
+            nicht einfach ein Restaurant ist – sondern ein Ort, zu dem man gerne zurückkommt.
+          </p>
+          <p class="team-card__text">
+            Ihr Credo: Gastfreundschaft ist keine Dienstleistung. Sie ist eine Haltung.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ WERTE ══ -->
+  <section class="section section--alt" aria-labelledby="values-heading">
+    <div class="container">
+      <div class="text-center fade-in">
+        <p class="section-label">Was uns wichtig ist</p>
+        <h2 id="values-heading">Unsere Werte</h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-card fade-in">
+          <h3>Familiär &amp; kinderfreundlich</h3>
+          <p>Kinder sind bei uns ausdrücklich willkommen. Wir haben Kinderstühle, eine kleine Kinderkarte und genug Geduld für die Kleinen am Tisch.</p>
+        </div>
+        <div class="value-card fade-in">
+          <h3>Frische &amp; Regionalität</h3>
+          <p>Wir arbeiten mit frischen Zutaten – wo möglich aus der Region, wo nötig direkt aus Italien. Keine Convenience, keine Kompromisse.</p>
+        </div>
+        <div class="value-card fade-in">
+          <h3>Persönlicher Service</h3>
+          <p>Wir sind kein anonymes Betrieb. Bei uns wird jeder Gast persönlich empfangen und individuell betreut – so wie man es von einem Familienrestaurant erwartet.</p>
+        </div>
+        <div class="value-card fade-in">
+          <h3>Echte Rezepte</h3>
+          <p>Unsere Gerichte basieren auf überlieferten Familienrezepten und werden täglich frisch zubereitet. Kein Einheitsgeschmack – jedes Gericht hat eine Geschichte.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FESTSPIEL-BANNER ══ -->
+  <div class="festspiel-banner fade-in">
+    <div class="container">
+      <h3>Festspielgäste herzlich willkommen</h3>
+      <p>
+        Das Ristorante Mediterraneo ist auch während der Bayreuther Festspiele für Sie geöffnet.
+        Ob vor der Vorstellung, in der Pause oder danach – wir freuen uns auf Sie.
+        <strong>Reservierung während der Festspielzeit wird dringend empfohlen.</strong>
+      </p>
+      <div style="margin-top: 1.8rem;">
+        <a href="kontakt.html" class="btn btn--outline">Tisch reservieren</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ RESTAURANT ATMOSPHÄRE ══ -->
+  <section class="section" aria-labelledby="atmosphere-heading">
+    <div class="container">
+      <div class="text-center fade-in">
+        <p class="section-label">Bei uns</p>
+        <h2 id="atmosphere-heading">Das Ambiente</h2>
+        <p class="section-subtitle">Warm, persönlich, mediterran – kommen Sie gern vorbei und überzeugen Sie sich selbst.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem;" class="atmosphere-grid">
+        <img
+          src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=700&q=80&auto=format&fit=crop"
+          alt="Weingläser mit Rotwein am gedeckten Tisch im Kerzenlicht"
+          loading="lazy"
+          width="700" height="525"
+          style="width:100%; height:260px; object-fit:cover; border-radius:var(--radius); box-shadow:var(--shadow-sm);">
+        <img
+          src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=700&q=80&auto=format&fit=crop"
+          alt="Gedeck im Restaurant – Teller, Besteck, gefaltete Serviette"
+          loading="lazy"
+          width="700" height="525"
+          style="width:100%; height:260px; object-fit:cover; border-radius:var(--radius); box-shadow:var(--shadow-sm);">
+        <img
+          src="https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?w=700&q=80&auto=format&fit=crop"
+          alt="Kerzenlicht auf einem Restauranttisch mit Weingläsern und mediteraner Dekoration"
+          loading="lazy"
+          width="700" height="525"
+          style="width:100%; height:260px; object-fit:cover; border-radius:var(--radius); box-shadow:var(--shadow-sm);">
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">Ristorante Mediterraneo</div>
+          <p class="footer__tagline">La dolce vita nel cuore di Bayreuth</p>
+          <p class="footer__desc">Authentische italienische Küche in Bayreuth. Familie Iacono Manno heißt Sie herzlich willkommen.</p>
+        </div>
+        <div>
+          <p class="footer__heading">Navigation</p>
+          <ul class="footer__list">
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="speisekarte.html">Speisekarte</a></li>
+            <li><a href="ueber-uns.html">Über uns</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="kontakt.html">Reservierung</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Kontakt</p>
+          <ul class="footer__list">
+            <li><p>Bahnhofstraße 13<br>95444 Bayreuth</p></li>
+            <li><a href="tel:+499217877447">+49 921 7877447</a></li>
+            <li><a href="mailto:info@mediterraneo-bayreuth.de">info@mediterraneo-bayreuth.de</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Öffnungszeiten</p>
+          <ul class="footer__list">
+            <li><p>Mo – Sa<br>11:30 – 14:00 &amp; 17:30 – 22:00</p></li>
+            <li><p>Sonntag<br>12:00 – 17:00 &amp; 18:00 – 00:00</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Ristorante Mediterraneo, Bayreuth.</p>
+        <p class="footer__demo">Demo-Website – alle Inhalte sind fiktiv. Erstellt von Christian Dietrich – Webdesign, Bayreuth.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    /* responsive atmosphere grid */
+    function checkAtmGrid() {
+      const g = document.querySelector('.atmosphere-grid');
+      if (!g) return;
+      g.style.gridTemplateColumns = window.innerWidth < 768 ? '1fr' : 'repeat(3, 1fr)';
+    }
+    checkAtmGrid();
+    window.addEventListener('resize', checkAtmGrid);
+  </script>
+</body>
+</html>

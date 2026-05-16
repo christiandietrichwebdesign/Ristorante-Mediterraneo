@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie – Ristorante Mediterraneo Bayreuth</title>
+  <meta name="description" content="Bilder aus unserem Ristorante Mediterraneo in Bayreuth – authentische italienische Gerichte, gemütliches Ambiente und mediterrane Küche. Lassen Sie sich inspirieren.">
+  <meta name="keywords" content="Ristorante Mediterraneo Galerie Bayreuth, Fotos Italienisches Restaurant Bayreuth">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ══ -->
+  <nav class="nav" role="navigation" aria-label="Hauptnavigation">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo">
+          Ristorante Mediterraneo
+          <span>Cucina Italiana · Bayreuth</span>
+        </a>
+        <ul class="nav__links" role="list">
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="speisekarte.html">Speisekarte</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html" class="btn btn--primary">Reservieren</a></li>
+        </ul>
+        <button class="nav__burger" aria-label="Menü öffnen">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav__mobile">
+      <a href="index.html">Startseite</a>
+      <a href="speisekarte.html">Speisekarte</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="kontakt.html">Reservierung & Kontakt</a>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <div class="gallery-hero">
+    <div class="container">
+      <p class="section-label">Eindrücke</p>
+      <h1 style="font-size: clamp(2rem, 4vw, 3.2rem); margin-bottom: .8rem;">Unsere Galerie</h1>
+      <p style="color: var(--color-text-muted); max-width: 540px; margin: 0 auto;">
+        Gerichte, Momente, Atmosphäre – ein Blick in unser Ristorante.
+        Klicken Sie auf ein Bild für die Detailansicht.
+      </p>
+    </div>
+  </div>
+
+  <!-- ══ GALLERY GRID ══ -->
+  <main>
+    <section class="section" aria-label="Bildergalerie">
+      <div class="container">
+        <div class="gallery-grid" role="list" aria-label="Galeriebilder">
+
+          <!-- 1: Large – Restaurant interior (span 2x2) -->
+          <div class="gallery-item fade-in" role="listitem" tabindex="0" aria-label="Bild öffnen: Restaurantinterieur">
+            <img
+              src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1200&q=80&auto=format&fit=crop"
+              alt="Warmes Restaurantambiente mit mediterraner Einrichtung, gedeckten Tischen und weichem Licht"
+              loading="lazy"
+              width="1200" height="800">
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__caption">Unser Ristorante – Gemütlichkeit pur</span>
+            </div>
+          </div>
+
+          <!-- 2: Spaghetti Carbonara -->
+          <div class="gallery-item fade-in" role="listitem" tabindex="0" aria-label="Bild öffnen: Spaghetti Carbonara">
+            <img
+              src="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=800&q=80&auto=format&fit=crop"
+              alt="Spaghetti Carbonara – cremige Pasta mit Guanciale und frischem schwarzen Pfeffer"
+              loading="lazy"
+              width="800" height="600">
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__caption">Spaghetti Carbonara</span>
+            </div>
+          </div>
+
+          <!-- 3: Pizza Margherita -->
+          <div class="gallery-item fade-in" role="listitem" tabindex="0" aria-label="Bild öffnen: Pizza Margherita">
+            <img
+              src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80&auto=format&fit=crop"
+              alt="Pizza Margherita frisch aus dem Steinofen mit Büffelmozzarella und Basilikum"
+              loading="lazy"
+              width="800" height="600">
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__caption">Pizza Margherita vom Steinofen</span>
+            </div>
+          </div>
+
+          <!-- 4: Tiramisu -->
+          <div class="gallery-item fade-in" role="listitem" tabindex="0" aria-label="Bild öffnen: Tiramisù">
+            <img
+              src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=800&q=80&auto=format&fit=crop"
+              alt="Klassisches Tiramisù mit Mascarpone, Espresso und Kakaopulver – serviert im Glas"
+              loading="lazy"
+              width="800" height="600">
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__caption">Tiramisù – nach Hausrezept</span>
+            </div>
+          </div>
+
+          <!-- 5: Bruschetta (span 2) -->
+          <div class="gallery-item fade-in" role="listitem" tabindex="0" aria-label="Bild öffnen: Bruschetta">
+            <img
+              src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=1200&q=80&auto=format&fit=crop"
+              alt="Bruschetta al Pomodoro – geröstetes Brot mit frischen Tomaten, Knoblauch und Basilikum"
+              loading="lazy"
+              width="1200" height="600">
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__caption">Bruschetta al Pomodoro</span>
+            </div>
+          </div>
+
+          <!-- 6: Weingl&auml;ser -->
+          <div class="gallery-item fade-in" role="listitem" tabindex="0" aria-label="Bild öffnen: Weingläser">
+            <img
+              src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=80&auto=format&fit=crop"
+              alt="Rotwein in eleganten Weingläsern – Chianti zum Abendessen"
+              loading="lazy"
+              width="800" height="600">
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__caption">Vino – Wein aus Italien</span>
+            </div>
+          </div>
+
+          <!-- 7: Risotto -->
+          <div class="gallery-item fade-in" role="listitem" tabindex="0" aria-label="Bild öffnen: Risotto">
+            <img
+              src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=800&q=80&auto=format&fit=crop"
+              alt="Cremiges Risotto mit Steinpilzen, frischem Parmesan und Rosmarin"
+              loading="lazy"
+              width="800" height="600">
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__caption">Risotto ai Funghi Porcini</span>
+            </div>
+          </div>
+
+          <!-- 8: Tischgedeck -->
+          <div class="gallery-item fade-in" role="listitem" tabindex="0" aria-label="Bild öffnen: Gedeckter Tisch">
+            <img
+              src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=800&q=80&auto=format&fit=crop"
+              alt="Gedeckter Restauranttisch mit Porzellan, Besteck und weißer Leinenserviette"
+              loading="lazy"
+              width="800" height="600">
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__caption">Bereit für den Abend</span>
+            </div>
+          </div>
+
+          <!-- 9: Panna Cotta -->
+          <div class="gallery-item fade-in" role="listitem" tabindex="0" aria-label="Bild öffnen: Panna Cotta">
+            <img
+              src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800&q=80&auto=format&fit=crop"
+              alt="Panna Cotta mit Beerensauce – elegantes Dessert auf weißem Teller"
+              loading="lazy"
+              width="800" height="600">
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__caption">Panna Cotta con Frutti di Bosco</span>
+            </div>
+          </div>
+
+          <!-- 10: Caprese -->
+          <div class="gallery-item fade-in" role="listitem" tabindex="0" aria-label="Bild öffnen: Caprese">
+            <img
+              src="https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?w=800&q=80&auto=format&fit=crop"
+              alt="Caprese – Büffelmozzarella mit reifen Tomaten, Basilikum und Olivenöl"
+              loading="lazy"
+              width="800" height="600">
+            <div class="gallery-item__overlay">
+              <span class="gallery-item__caption">Caprese – Sommer auf dem Teller</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Hint -->
+        <p style="text-align:center; color:var(--color-text-muted); font-size:.875rem; margin-top: 2rem; font-style:italic;">
+          Klicken Sie auf ein Bild, um es in der Vollansicht zu betrachten. Mit den Pfeiltasten navigieren.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══ CTA ══ -->
+    <section class="section section--alt" style="padding: 3.5rem 0; text-align:center;">
+      <div class="container fade-in">
+        <p class="section-label">Bereit für Ihren Besuch?</p>
+        <h2 style="margin-bottom: 1rem;">Reservieren Sie Ihren Tisch</h2>
+        <p style="color: var(--color-text-muted); max-width:500px; margin: 0 auto 2rem;">
+          Erleben Sie die Atmosphäre und die Gerichte persönlich – wir freuen uns auf Sie.
+        </p>
+        <a href="kontakt.html" class="btn btn--primary">Jetzt reservieren</a>
+        <a href="speisekarte.html" class="btn btn--outline-dark" style="margin-left: 1rem;">Zur Speisekarte</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══ LIGHTBOX ══ -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Bildansicht">
+    <span class="lightbox__close" role="button" aria-label="Schließen" tabindex="0">&times;</span>
+    <span class="lightbox__nav lightbox__nav--prev" role="button" aria-label="Vorheriges Bild" tabindex="0">&#8249;</span>
+    <img class="lightbox__img" src="" alt="" loading="lazy">
+    <span class="lightbox__nav lightbox__nav--next" role="button" aria-label="Nächstes Bild" tabindex="0">&#8250;</span>
+    <p class="lightbox__caption"></p>
+  </div>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">Ristorante Mediterraneo</div>
+          <p class="footer__tagline">La dolce vita nel cuore di Bayreuth</p>
+          <p class="footer__desc">Authentische italienische Küche in Bayreuth. Familie Iacono Manno heißt Sie herzlich willkommen.</p>
+        </div>
+        <div>
+          <p class="footer__heading">Navigation</p>
+          <ul class="footer__list">
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="speisekarte.html">Speisekarte</a></li>
+            <li><a href="ueber-uns.html">Über uns</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="kontakt.html">Reservierung</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Kontakt</p>
+          <ul class="footer__list">
+            <li><p>Bahnhofstraße 13<br>95444 Bayreuth</p></li>
+            <li><a href="tel:+499217877447">+49 921 7877447</a></li>
+            <li><a href="mailto:info@mediterraneo-bayreuth.de">info@mediterraneo-bayreuth.de</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Öffnungszeiten</p>
+          <ul class="footer__list">
+            <li><p>Mo – Sa<br>11:30 – 14:00 &amp; 17:30 – 22:00</p></li>
+            <li><p>Sonntag<br>12:00 – 17:00 &amp; 18:00 – 00:00</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Ristorante Mediterraneo, Bayreuth.</p>
+        <p class="footer__demo">Demo-Website – alle Inhalte sind fiktiv. Erstellt von Christian Dietrich – Webdesign, Bayreuth.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    /* keyboard accessibility for gallery items */
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          item.click();
+        }
+      });
+    });
+    /* keyboard for lightbox nav */
+    document.querySelectorAll('.lightbox__nav, .lightbox__close').forEach(el => {
+      el.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click(); }
+      });
+    });
+  </script>
+</body>
+</html>

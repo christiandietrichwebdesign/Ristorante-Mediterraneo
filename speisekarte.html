@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Speisekarte – Ristorante Mediterraneo Bayreuth</title>
+  <meta name="description" content="Entdecken Sie unsere umfangreiche Speisekarte mit Antipasti, Pizza, Pasta, Secondi und Dolci. Authentische italienische Gerichte im Ristorante Mediterraneo, Bahnhofstraße 13, Bayreuth.">
+  <meta name="keywords" content="Speisekarte Italienisches Restaurant Bayreuth, Pizza Bayreuth, Pasta Bayreuth, Antipasti Bayreuth">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .menu-allergen-note {
+      background: var(--color-bg-alt);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.5rem;
+      font-size: .85rem;
+      color: var(--color-text-muted);
+      margin-top: 3rem;
+      border-left: 3px solid var(--color-gold);
+    }
+    .veg-badge {
+      display: inline-block;
+      font-size: .7rem;
+      padding: .15rem .5rem;
+      border-radius: 20px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin-left: .5rem;
+      vertical-align: middle;
+    }
+    .veg-badge--v  { background: #eef5e4; color: #4a7c1a; }
+    .veg-badge--s  { background: #fce8e4; color: #c0522a; }
+    .menu-intro {
+      text-align: center;
+      padding: 4rem 0 2rem;
+      background: var(--color-bg-alt);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ══ -->
+  <nav class="nav" role="navigation" aria-label="Hauptnavigation">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo">
+          Ristorante Mediterraneo
+          <span>Cucina Italiana · Bayreuth</span>
+        </a>
+        <ul class="nav__links" role="list">
+          <li><a href="index.html">Startseite</a></li>
+          <li><a href="speisekarte.html">Speisekarte</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="kontakt.html" class="btn btn--primary">Reservieren</a></li>
+        </ul>
+        <button class="nav__burger" aria-label="Menü öffnen">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="nav__mobile">
+      <a href="index.html">Startseite</a>
+      <a href="speisekarte.html">Speisekarte</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="kontakt.html">Reservierung & Kontakt</a>
+    </div>
+  </nav>
+
+  <!-- ══ INTRO ══ -->
+  <div class="menu-intro">
+    <div class="container">
+      <p class="section-label">Cucina Italiana</p>
+      <h1 style="font-size: clamp(2rem, 4vw, 3rem); margin-bottom: .8rem;">La nostra Speisekarte</h1>
+      <p style="color: var(--color-text-muted); max-width: 560px; margin: 0 auto;">
+        Alle Gerichte werden frisch zubereitet. Die Portionen richten sich nach dem Hunger –
+        sprechen Sie uns gerne an, wenn Sie Fragen zu Zutaten oder Allergenen haben.
+      </p>
+    </div>
+  </div>
+
+  <!-- ══ STICKY CATEGORY NAV ══ -->
+  <nav class="menu-nav" aria-label="Speisekarten-Kategorien">
+    <div class="container">
+      <div class="menu-nav__inner">
+        <button class="menu-nav__btn active" data-target="all">Alle</button>
+        <button class="menu-nav__btn" data-target="antipasti">Antipasti</button>
+        <button class="menu-nav__btn" data-target="suppen">Suppen</button>
+        <button class="menu-nav__btn" data-target="insalate">Insalate</button>
+        <button class="menu-nav__btn" data-target="pizza">Pizza</button>
+        <button class="menu-nav__btn" data-target="pasta">Pasta</button>
+        <button class="menu-nav__btn" data-target="secondi">Secondi</button>
+        <button class="menu-nav__btn" data-target="dolci">Dolci</button>
+        <button class="menu-nav__btn" data-target="vini">Vini & Bevande</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ MAIN MENU CONTENT ══ -->
+  <main>
+
+    <!-- ANTIPASTI -->
+    <section class="menu-section" data-category="antipasti" aria-labelledby="antipasti-heading">
+      <div class="container">
+        <div class="menu-section__header fade-in">
+          <h2 class="menu-section__title" id="antipasti-heading">Antipasti</h2>
+          <p class="menu-section__sub">Vorspeisen &middot; Starters</p>
+        </div>
+        <div class="menu-items">
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Bruschetta al Pomodoro <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Geröstetes Ciabatta mit frischen Tomaten, Knoblauch, Basilikum und nativem Olivenöl extra</p>
+            </div>
+            <div class="menu-item__price">7,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Caprese <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Büffelmozzarella, reife Tomaten, frisches Basilikum, Olivenöl und Balsamico-Reduktion</p>
+            </div>
+            <div class="menu-item__price">9,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Vitello Tonnato</div>
+              <p class="menu-item__desc">Zarte gekochte Kalbsscheiben mit cremiger Thunfisch-Kapern-Sauce und Zitronenzeste</p>
+            </div>
+            <div class="menu-item__price">12,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Carpaccio di Manzo</div>
+              <p class="menu-item__desc">Hauchdünnes Rinderfilet, Rucola, Parmesanspäne, Kapern und Zitrone</p>
+            </div>
+            <div class="menu-item__price">13,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Antipasto Misto</div>
+              <p class="menu-item__desc">Auswahl aus gegrilltem Gemüse, Affettati Misti, Oliven, mariniertem Mozzarella und Bruschetta</p>
+            </div>
+            <div class="menu-item__price">14,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Gamberi all'Aglio</div>
+              <p class="menu-item__desc">Gegrillte Garnelen mit Knoblauch, Chili, Weißwein und Petersilie, dazu geröstetes Brot</p>
+            </div>
+            <div class="menu-item__price">13,50 €</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPEN -->
+    <section class="menu-section section--alt" data-category="suppen" aria-labelledby="suppen-heading">
+      <div class="container">
+        <div class="menu-section__header fade-in">
+          <h2 class="menu-section__title" id="suppen-heading">Zuppe</h2>
+          <p class="menu-section__sub">Suppen &middot; Soups</p>
+        </div>
+        <div class="menu-items">
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Minestrone <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Klassische Gemüsesuppe mit saisonalem Gemüse, Cannellini-Bohnen und Parmesan</p>
+            </div>
+            <div class="menu-item__price">7,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Zuppa di Pesce</div>
+              <p class="menu-item__desc">Fischsuppe mit Meeresfrüchten, Garnelen, Muscheln, Tomaten und Safran</p>
+            </div>
+            <div class="menu-item__price">12,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Ribollita <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Toskanische Brotsuppe mit schwarzem Kohl, weißen Bohnen und Olivenöl – ein Klassiker</p>
+            </div>
+            <div class="menu-item__price">8,50 €</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- INSALATE -->
+    <section class="menu-section" data-category="insalate" aria-labelledby="insalate-heading">
+      <div class="container">
+        <div class="menu-section__header fade-in">
+          <h2 class="menu-section__title" id="insalate-heading">Insalate</h2>
+          <p class="menu-section__sub">Salate &middot; Salads</p>
+        </div>
+        <div class="menu-items">
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Insalata Mista <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Gemischter Blattsalat mit Tomaten, Gurken, Oliven und Balsamico-Vinaigrette</p>
+            </div>
+            <div class="menu-item__price">7,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Insalata di Rucola <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Rucola, Kirschtomaten, Parmesanspäne, Pinienkerne und Zitrone-Olivenöl-Dressing</p>
+            </div>
+            <div class="menu-item__price">9,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Caesar Salad</div>
+              <p class="menu-item__desc">Romanasalat, Parmesanspäne, Croutons und cremiges Caesar-Dressing – wahlweise mit Hähnchen</p>
+            </div>
+            <div class="menu-item__price">10,50 €</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PIZZA -->
+    <section class="menu-section section--alt" data-category="pizza" aria-labelledby="pizza-heading">
+      <div class="container">
+        <div class="menu-section__header fade-in">
+          <h2 class="menu-section__title" id="pizza-heading">Pizza</h2>
+          <p class="menu-section__sub">Aus dem Steinofen &middot; Stone-baked</p>
+        </div>
+        <div class="menu-items">
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Margherita <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">San-Marzano-Tomatensauce, Büffelmozzarella, frisches Basilikum</p>
+            </div>
+            <div class="menu-item__price">9,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Napoli</div>
+              <p class="menu-item__desc">Tomatensauce, Mozzarella, Sardellen, Kapern, Oregano, Oliven</p>
+            </div>
+            <div class="menu-item__price">11,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Quattro Stagioni</div>
+              <p class="menu-item__desc">Tomatensauce, Mozzarella, Schinken, Pilze, Artischocken, Oliven – vier Jahreszeiten</p>
+            </div>
+            <div class="menu-item__price">13,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Diavola <span class="veg-badge veg-badge--s">scharf</span></div>
+              <p class="menu-item__desc">Tomatensauce, Mozzarella, scharfe Salami, Chili – für mutige Genießer</p>
+            </div>
+            <div class="menu-item__price">12,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Calzone</div>
+              <p class="menu-item__desc">Gefaltete Pizza mit Ricotta, Mozzarella, Schinken und Tomatensauce – innen drin steckt das Beste</p>
+            </div>
+            <div class="menu-item__price">12,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Quattro Formaggi <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Mozzarella, Gorgonzola, Taleggio, Parmigiano – vier Käse auf knusprigem Boden</p>
+            </div>
+            <div class="menu-item__price">13,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Prosciutto e Funghi</div>
+              <p class="menu-item__desc">Tomatensauce, Mozzarella, Prosciutto Cotto, frische Champignons</p>
+            </div>
+            <div class="menu-item__price">12,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Vegetariana <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Tomatensauce, Mozzarella, gegrillte Zucchini, Paprika, Aubergine, Spinat und Rucola</p>
+            </div>
+            <div class="menu-item__price">12,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Salmone</div>
+              <p class="menu-item__desc">Mozzarella, geräucherter Lachs, Kapern, Crème fraîche – nach dem Backen belegt</p>
+            </div>
+            <div class="menu-item__price">14,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Tonno e Cipolla</div>
+              <p class="menu-item__desc">Tomatensauce, Mozzarella, Thunfisch und rote Zwiebeln</p>
+            </div>
+            <div class="menu-item__price">12,00 €</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PASTA -->
+    <section class="menu-section" data-category="pasta" aria-labelledby="pasta-heading">
+      <div class="container">
+        <div class="menu-section__header fade-in">
+          <h2 class="menu-section__title" id="pasta-heading">Pasta & Risotto</h2>
+          <p class="menu-section__sub">Täglich frisch zubereitet &middot; Freshly prepared daily</p>
+        </div>
+        <div class="menu-items">
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Spaghetti Carbonara</div>
+              <p class="menu-item__desc">Ei, Pecorino Romano, Guanciale, schwarzer Pfeffer – die römische Original-Version</p>
+            </div>
+            <div class="menu-item__price">13,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Penne all'Arrabbiata <span class="veg-badge veg-badge--v">V</span> <span class="veg-badge veg-badge--s">scharf</span></div>
+              <p class="menu-item__desc">Tomatensauce mit Knoblauch und Chili – einfach, pikant, perfekt</p>
+            </div>
+            <div class="menu-item__price">11,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Tagliatelle al Ragù Bolognese</div>
+              <p class="menu-item__desc">Handgemachte Tagliatelle mit langsamgekochtem Rindfleisch-Ragù nach Familienrezept</p>
+            </div>
+            <div class="menu-item__price">14,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Risotto ai Funghi Porcini <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Cremiges Risotto mit Steinpilzen, Weißwein, Butter und Parmigiano Reggiano</p>
+            </div>
+            <div class="menu-item__price">15,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Spaghetti alle Vongole</div>
+              <p class="menu-item__desc">Venusmuscheln, Knoblauch, Weißwein, Petersilie – ein Hauch Meereswind</p>
+            </div>
+            <div class="menu-item__price">16,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Gnocchi al Gorgonzola <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Hausgemachte Kartoffelgnocchi in cremiger Gorgonzola-Walnuss-Sauce</p>
+            </div>
+            <div class="menu-item__price">13,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Fettuccine al Salmone</div>
+              <p class="menu-item__desc">Breite Nudeln mit geräuchertem Lachs, Kapern, Zitrone und leichter Sahnesauce</p>
+            </div>
+            <div class="menu-item__price">15,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Lasagne al Forno</div>
+              <p class="menu-item__desc">Klassische Schichtlasagne mit Rindfleisch-Ragù, Béchamel und Parmigiano – aus dem Ofen</p>
+            </div>
+            <div class="menu-item__price">14,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Risotto ai Frutti di Mare</div>
+              <p class="menu-item__desc">Meeresfrüchte-Risotto mit Garnelen, Tintenfisch, Muscheln und Safran</p>
+            </div>
+            <div class="menu-item__price">18,00 €</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECONDI -->
+    <section class="menu-section section--alt" data-category="secondi" aria-labelledby="secondi-heading">
+      <div class="container">
+        <div class="menu-section__header fade-in">
+          <h2 class="menu-section__title" id="secondi-heading">Secondi Piatti</h2>
+          <p class="menu-section__sub">Hauptgerichte &middot; Main Courses</p>
+        </div>
+        <div class="menu-items">
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Saltimbocca alla Romana</div>
+              <p class="menu-item__desc">Kalbsmedaillons mit Prosciutto und Salbei, in Weißwein und Butter gebraten</p>
+            </div>
+            <div class="menu-item__price">22,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Scaloppine al Limone</div>
+              <p class="menu-item__desc">Zartes Kalbsschnitzel in Zitronenbutter, dazu Kapern und frische Petersilie</p>
+            </div>
+            <div class="menu-item__price">21,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Branzino al Forno</div>
+              <p class="menu-item__desc">Im Ofen gebackener Wolfsbarsch mit Oliven, Kapern, Tomaten und Rosmarin</p>
+            </div>
+            <div class="menu-item__price">24,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Tagliata di Manzo</div>
+              <p class="menu-item__desc">Gegrilltes Rinderfilet auf Rucola mit Parmesanspänen, Kirschtomaten und Balsamico</p>
+            </div>
+            <div class="menu-item__price">28,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Pollo alla Griglia</div>
+              <p class="menu-item__desc">Gegrillte Hähnchenbrust mit Rosmarin, Zitrone und Knoblauch, dazu Grillgemüse</p>
+            </div>
+            <div class="menu-item__price">18,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Gamberi alla Griglia</div>
+              <p class="menu-item__desc">Gegrillte Riesengarnelen mit Knoblauch-Chili-Butter, dazu Zitrone und Brot</p>
+            </div>
+            <div class="menu-item__price">23,00 €</div>
+          </div>
+
+        </div>
+        <div style="margin-top: 1.5rem; padding: 1rem 1.4rem; background: var(--color-white); border-radius: var(--radius); font-size: .875rem; color: var(--color-text-muted);">
+          <strong>Contorni:</strong> Zu den Hauptgerichten empfehlen wir unsere Beilagen: Gegrilltes Gemüse (4,50 €), Patate al Forno (4,50 €), Rucola-Salat (5,00 €) oder Pommes Frites (4,00 €).
+        </div>
+      </div>
+    </section>
+
+    <!-- DOLCI -->
+    <section class="menu-section" data-category="dolci" aria-labelledby="dolci-heading">
+      <div class="container">
+        <div class="menu-section__header fade-in">
+          <h2 class="menu-section__title" id="dolci-heading">Dolci</h2>
+          <p class="menu-section__sub">Desserts &middot; Süßes zum Abschluss</p>
+        </div>
+        <div class="menu-items">
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Tiramisù <em style="font-size:.8rem; color: var(--color-text-muted);">– Hausrezept</em></div>
+              <p class="menu-item__desc">Löffelbiskuits, Espresso, Mascarpone-Creme und Kakaopulver – nach dem Rezept der Familie Iacono Manno</p>
+            </div>
+            <div class="menu-item__price">7,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Panna Cotta <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Zarte Vanille-Sahne-Creme mit Beerensoße oder Karamell – nach Jahreszeit</p>
+            </div>
+            <div class="menu-item__price">6,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Gelato Artigianale <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Drei Kugeln handwerkliches Eis nach Wahl – Sorten je nach Saison und Tagesverfügbarkeit</p>
+            </div>
+            <div class="menu-item__price">6,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Cannoli Siciliani</div>
+              <p class="menu-item__desc">Frittierte Gebäckröllchen mit Ricotta-Füllung, kandierten Früchten und Pistazien</p>
+            </div>
+            <div class="menu-item__price">7,00 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Torta della Nonna <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Mürbeigentarte mit Vanille-Crème pâtissière und Pinienkernen – der Kuchen wie bei Nonna</p>
+            </div>
+            <div class="menu-item__price">7,50 €</div>
+          </div>
+
+          <div class="menu-item fade-in">
+            <div class="menu-item__info">
+              <div class="menu-item__name">Affogato al Caffè <span class="veg-badge veg-badge--v">V</span></div>
+              <p class="menu-item__desc">Vanilleeis mit einem heißen Espresso übergossen – einfach und unwiderstehlich</p>
+            </div>
+            <div class="menu-item__price">5,50 €</div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- VINI & BEVANDE -->
+    <section class="menu-section section--alt" data-category="vini" aria-labelledby="vini-heading">
+      <div class="container">
+        <div class="menu-section__header fade-in">
+          <h2 class="menu-section__title" id="vini-heading">Vini & Bevande</h2>
+          <p class="menu-section__sub">Weine & Getränke &middot; Wines & Beverages</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem;" class="vini-grid">
+
+          <div>
+            <h3 style="font-size: 1.1rem; color: var(--color-olive); margin-bottom: 1.2rem; font-family: var(--font-head);">Vini Rossi – Rotweine</h3>
+            <div class="menu-items">
+              <div class="menu-item fade-in">
+                <div class="menu-item__info">
+                  <div class="menu-item__name">Chianti Classico DOCG</div>
+                  <p class="menu-item__desc">Toskanischer Sangiovese – 0,25 l / Flasche 0,75 l</p>
+                </div>
+                <div class="menu-item__price">6,50 € / 26 €</div>
+              </div>
+              <div class="menu-item fade-in">
+                <div class="menu-item__info">
+                  <div class="menu-item__name">Montepulciano d'Abruzzo</div>
+                  <p class="menu-item__desc">Vollmundig, würzig – 0,25 l / 0,75 l</p>
+                </div>
+                <div class="menu-item__price">5,50 € / 22 €</div>
+              </div>
+              <div class="menu-item fade-in">
+                <div class="menu-item__info">
+                  <div class="menu-item__name">Primitivo di Manduria</div>
+                  <p class="menu-item__desc">Kräftig, fruchtig aus Apulien – 0,25 l / 0,75 l</p>
+                </div>
+                <div class="menu-item__price">6,00 € / 24 €</div>
+              </div>
+              <div class="menu-item fade-in">
+                <div class="menu-item__info">
+                  <div class="menu-item__name">Hauswein Rosso</div>
+                  <p class="menu-item__desc">Karaffe 0,25 l / 0,5 l</p>
+                </div>
+                <div class="menu-item__price">4,50 € / 8,50 €</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 style="font-size: 1.1rem; color: var(--color-olive); margin-bottom: 1.2rem; font-family: var(--font-head);">Vini Bianchi – Weißweine</h3>
+            <div class="menu-items">
+              <div class="menu-item fade-in">
+                <div class="menu-item__info">
+                  <div class="menu-item__name">Pinot Grigio delle Venezie</div>
+                  <p class="menu-item__desc">Frisch, leicht – 0,25 l / Flasche 0,75 l</p>
+                </div>
+                <div class="menu-item__price">5,50 € / 22 €</div>
+              </div>
+              <div class="menu-item fade-in">
+                <div class="menu-item__info">
+                  <div class="menu-item__name">Soave Classico DOC</div>
+                  <p class="menu-item__desc">Garganega, trocken, elegant – 0,25 l / 0,75 l</p>
+                </div>
+                <div class="menu-item__price">5,50 € / 22 €</div>
+              </div>
+              <div class="menu-item fade-in">
+                <div class="menu-item__info">
+                  <div class="menu-item__name">Prosecco DOC</div>
+                  <p class="menu-item__desc">Glas 0,1 l / Flasche 0,75 l</p>
+                </div>
+                <div class="menu-item__price">5,00 € / 28 €</div>
+              </div>
+              <div class="menu-item fade-in">
+                <div class="menu-item__info">
+                  <div class="menu-item__name">Hauswein Bianco</div>
+                  <p class="menu-item__desc">Karaffe 0,25 l / 0,5 l</p>
+                </div>
+                <div class="menu-item__price">4,50 € / 8,50 €</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div style="margin-top: 2.5rem;">
+          <h3 style="font-size: 1.1rem; color: var(--color-olive); margin-bottom: 1.2rem; font-family: var(--font-head);">Bevande – Getränke</h3>
+          <div class="menu-items">
+            <div class="menu-item fade-in">
+              <div class="menu-item__info">
+                <div class="menu-item__name">Acqua minerale</div>
+                <p class="menu-item__desc">Still oder sprudelnd – 0,25 l / 0,75 l</p>
+              </div>
+              <div class="menu-item__price">2,50 € / 5,00 €</div>
+            </div>
+            <div class="menu-item fade-in">
+              <div class="menu-item__info">
+                <div class="menu-item__name">Softdrinks</div>
+                <p class="menu-item__desc">Coca-Cola, Fanta, Sprite, Bitter Lemon – 0,3 l</p>
+              </div>
+              <div class="menu-item__price">3,50 €</div>
+            </div>
+            <div class="menu-item fade-in">
+              <div class="menu-item__info">
+                <div class="menu-item__name">Espresso</div>
+                <p class="menu-item__desc">Illy-Kaffee – der Abschluss jedes guten Mahls</p>
+              </div>
+              <div class="menu-item__price">2,50 €</div>
+            </div>
+            <div class="menu-item fade-in">
+              <div class="menu-item__info">
+                <div class="menu-item__name">Cappuccino</div>
+                <p class="menu-item__desc">Espresso mit aufgeschäumter Milch</p>
+              </div>
+              <div class="menu-item__price">3,50 €</div>
+            </div>
+            <div class="menu-item fade-in">
+              <div class="menu-item__info">
+                <div class="menu-item__name">Digestivi</div>
+                <p class="menu-item__desc">Limoncello, Grappa, Amaretto, Sambuca – nach Saison und Verfügbarkeit</p>
+              </div>
+              <div class="menu-item__price">4,00 €</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-allergen-note fade-in">
+          <strong>Allergene & Unverträglichkeiten:</strong> Unsere Gerichte können Spuren von Gluten, Nüssen, Milch, Eiern, Fisch, Schalentieren und anderen Allergenen enthalten.
+          Bitte informieren Sie uns vor der Bestellung über Lebensmittelallergien oder -unverträglichkeiten – wir helfen Ihnen gerne weiter.
+          <br><strong>V</strong> = vegetarisch.
+          Alle Preise inkl. gesetzlicher MwSt. Preisänderungen vorbehalten.
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo">Ristorante Mediterraneo</div>
+          <p class="footer__tagline">La dolce vita nel cuore di Bayreuth</p>
+          <p class="footer__desc">Authentische italienische Küche in Bayreuth. Familie Iacono Manno heißt Sie herzlich willkommen.</p>
+        </div>
+        <div>
+          <p class="footer__heading">Navigation</p>
+          <ul class="footer__list">
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="speisekarte.html">Speisekarte</a></li>
+            <li><a href="ueber-uns.html">Über uns</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="kontakt.html">Reservierung</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Kontakt</p>
+          <ul class="footer__list">
+            <li><p>Bahnhofstraße 13<br>95444 Bayreuth</p></li>
+            <li><a href="tel:+499217877447">+49 921 7877447</a></li>
+            <li><a href="mailto:info@mediterraneo-bayreuth.de">info@mediterraneo-bayreuth.de</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Öffnungszeiten</p>
+          <ul class="footer__list">
+            <li><p>Mo – Sa<br>11:30 – 14:00 &amp; 17:30 – 22:00</p></li>
+            <li><p>Sonntag<br>12:00 – 17:00 &amp; 18:00 – 00:00</p></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Ristorante Mediterraneo, Bayreuth.</p>
+        <p class="footer__demo">Demo-Website – alle Inhalte sind fiktiv. Erstellt von Christian Dietrich – Webdesign, Bayreuth.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    /* responsive vini grid */
+    function checkViniGrid() {
+      const grid = document.querySelector('.vini-grid');
+      if (!grid) return;
+      grid.style.gridTemplateColumns = window.innerWidth < 768 ? '1fr' : '1fr 1fr';
+    }
+    checkViniGrid();
+    window.addEventListener('resize', checkViniGrid);
+  </script>
+</body>
+</html>
